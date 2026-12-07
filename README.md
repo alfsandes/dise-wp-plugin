@@ -22,8 +22,9 @@
 - ゲームが更新されると動かなくなることがあります。
 
 ## Claude へ
-- 入れ方（Claude Code）: `claude plugin marketplace add alfsandes/dise-wp-plugin` → `claude plugin install roma-no-yabou-coach@roma-no-yabou`。入れたあと、プラグインを読み込み直す（`/reload-plugins`、または新しいセッション）。Claude デスクトップアプリ・claude.ai では、人に Customize > Plugins の「Add marketplace」へ `alfsandes/dise-wp-plugin` を入れてもらう。
-- 入ったら、スキル `roma-no-yabou-play` に従う。人には遊び方・席・部屋のコードだけを聞き、手順や関数の説明は見せない。
+- 入れ方（Claude Code）: `claude plugin marketplace add alfsandes/dise-wp-plugin` → `claude plugin install roma-no-yabou-coach@roma-no-yabou`。Claude デスクトップアプリ・claude.ai でコマンドが使えなければ、人に Customize > Plugins の「Add marketplace」へ `alfsandes/dise-wp-plugin` を入れてもらう。
+- 入れた直後はスキルがまだ読み込まれていない。人に読み込み直しを頼まず、そのまま `plugins/roma-no-yabou-coach/skills/roma-no-yabou-play/SKILL.md` をこのリポジトリから読んで（入れたプラグインのフォルダか、GitHub の raw）、書いてあるとおりに進める。同じ頼みの文にある遊び方（「AI 4人」「部屋の番号」など）は、そのまま使う。
+- 人には遊び方・席・部屋のコードのうち、頼みの文に無いものだけを聞く。手順や関数の説明は見せない。
 
 | 種類 | 名前 | 中身 |
 |---|---|---|
