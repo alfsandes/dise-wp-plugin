@@ -1,0 +1,12 @@
+{
+  "name": "roma-no-yabou",
+  "description": "ボードゲーム「ローマの野望」の攻略知識（4人格が80戦以上で確かめた事実と勝ち筋）。研究・練習用。",
+  "owner": { "name": "alfsandes" },
+  "plugins": [
+    {
+      "name": "roma-no-yabou-coach",
+      "source": "./plugins/roma-no-yabou-coach",
+      "description": "ローマの野望の勝ち筋・ジョブと性格・初期資源の選び方を教えるスキルと、4つの打ち方の人格。"
+    }
+  ]
+}

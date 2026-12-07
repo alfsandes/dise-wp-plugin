@@ -1,0 +1,8 @@
+{
+  "name": "roma-no-yabou-coach",
+  "version": "0.13.0",
+  "description": "ボードゲーム「ローマの野望」の攻略知識とドライバ。勝ち筋・ジョブと性格・初期資源の選び方・置き方の事実、4つの打ち方の人格。研究・練習用で、ランキングには登録しない。",
+  "author": { "name": "alfsandes" },
+  "license": "MIT",
+  "keywords": ["board-game", "strategy", "roma-no-yabou"]
+}
